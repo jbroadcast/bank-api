@@ -1,0 +1,7 @@
+spring:
+  config:
+    import: optional:file:.env
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST}:localhost:5432/${POSTGRES_DB:bank}
+    username: ${POSTGRES_USERNAME:postgres}
+    password: ${POSTGRES_PASSWORD:postgres}
