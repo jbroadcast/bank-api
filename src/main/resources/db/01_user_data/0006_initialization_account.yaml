@@ -1,0 +1,37 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0006-initialization-account
+      author: javadev
+      schemaName: bank
+      changes:
+
+        - insert:
+            tableName: account
+            columns:
+              - column: { name: user_id, value: 1 } # Alexeev Alex
+              - column: { name: balance, valueNumeric: 1000.00 }
+              - column: { name: initial_deposit, valueNumeric: 1000.00 }
+        - insert:
+            tableName: account
+            columns:
+              - column: { name: user_id, value: 2 } # Borisov Boris
+              - column: { name: balance, valueNumeric: 1500.00 }
+              - column: { name: initial_deposit, valueNumeric: 1500.00 }
+        - insert:
+            tableName: account
+            columns:
+              - column: { name: user_id, value: 3 } # Viktorov Viktor
+              - column: { name: balance, valueNumeric: 2000.00 }
+              - column: { name: initial_deposit, valueNumeric: 2000.00 }
+        - insert:
+            tableName: account
+            columns:
+              - column: { name: user_id, value: 4 } # Grigoriev Grigory
+              - column: { name: balance, valueNumeric: 2500.00 }
+              - column: { name: initial_deposit, valueNumeric: 2500.00 }
+        - insert:
+            tableName: account
+            columns:
+              - column: { name: user_id, value: 5 } # Danylov Daniil
+              - column: { name: balance, valueNumeric: 3000.00 }
+              - column: { name: initial_deposit, valueNumeric: 3000.00 }

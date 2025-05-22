@@ -1,0 +1,37 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0005-initialization-user
+      author: javadev
+      schemaName: bank
+      changes:
+
+        - insert:
+            tableName: usr
+            columns:
+              - column: { name: name, value: 'Alexeev Alex' }
+              - column: { name: date_of_birth, value: '1991-01-01' }
+              - column: { name: password, value: '$2a$10$WuLYpnu.UHxECIo3ICHMuOZjmXNwnyheTfABfSGlC1deqeAGXBF6S' }
+        - insert:
+            tableName: usr
+            columns:
+              - column: { name: name, value: 'Borisov Boris' }
+              - column: { name: date_of_birth, value: '1992-02-02' }
+              - column: { name: password, value: '$2a$10$6Yf2djMz/kCEjKO8wMYg7OyblvQydenILiVUHLtYhxVx/5Tu31u0e' }
+        - insert:
+            tableName: usr
+            columns:
+              - column: { name: name, value: 'Viktorov Viktor' }
+              - column: { name: date_of_birth, value: '1993-03-03' }
+              - column: { name: password, value: '$2a$10$tMm1Y8W491m.1uHvoqpQp.Kr3P/7OAC1qc5lTwm5pUhUUL.ZKZmJq' }
+        - insert:
+            tableName: usr
+            columns:
+              - column: { name: name, value: 'Grigoriev Grigory' }
+              - column: { name: date_of_birth, value: '1994-04-04' }
+              - column: { name: password, value: '$2a$10$sYhcZ52nMBgKw4dQbEnbce4Pik66GBxHJ6nqVJs7zbw6/HdlQjMvS' }
+        - insert:
+            tableName: usr
+            columns:
+              - column: { name: name, value: 'Danylov Daniil' }
+              - column: { name: date_of_birth, value: '1995-05-05' }
+              - column: { name: password, value: '$2a$10$1LtQzu/JlVz2kHvdTakcaesx08BeBxZZQT2A8gkfqUGlQuawlYbY.' }

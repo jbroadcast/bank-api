@@ -1,0 +1,33 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0002-create-account-table
+      author: javadev
+      schemaName: bank
+      changes:
+        - createTable:
+            tableName: account
+            columns:
+              - column:
+                 name: id
+                 type: bigint
+                 constraints:
+                   primaryKey: true
+                 defaultValueSequenceNext: 'account_seq'
+              - column:
+                 name: user_id
+                 type: bigint
+                 constraints:
+                   nullable: false
+                   unique: true  # У пользователя должен быть строго один ACCOUNT
+                   foreignKeyName: fk_account_user
+                   references: usr(id)
+              - column:
+                 name: balance
+                 type: decimal(19, 2)
+                 constraints:
+                   nullable: false
+              - column:
+                  name: initial_deposit # начальный депозит используется для начисления % по вкладу
+                  type: decimal(19, 2)
+                  constraints:
+                    nullable: false

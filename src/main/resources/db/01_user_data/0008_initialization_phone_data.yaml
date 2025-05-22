@@ -1,0 +1,52 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0008-initialization-phone-data
+      author: javadev
+      schemaName: bank
+      changes:
+
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 1 } # Alexeev Alex
+              - column: { name: phone, value: '79251234001' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 1 } # Alexeev Alex
+              - column: { name: phone, value: '79251234002' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 1 } # Alexeev Alex
+              - column: { name: phone, value: '79251234003' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 2 } # Borisov Boris
+              - column: { name: phone, value: '79251234010' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 2 } # Borisov Boris
+              - column: { name: phone, value: '79251234011' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 3 } # Viktorov Viktor
+              - column: { name: phone, value: '79251234020' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 4 } # Grigoriev Grigory
+              - column: { name: phone, value: '79251234030' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 4 } # Grigoriev Grigory
+              - column: { name: phone, value: '79251234031' }
+        - insert:
+            tableName: phone_data
+            columns:
+              - column: { name: user_id, value: 5 } # Danylov Daniil
+              - column: { name: phone, value: '79251234040' }

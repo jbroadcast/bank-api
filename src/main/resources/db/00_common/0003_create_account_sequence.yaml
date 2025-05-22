@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0003-create-account-sequence
+      author: javadev
+      schemaName: bank
+      changes:
+        - createSequence:
+            sequenceName: account_seq
+            dataType: bigint
+            startValue: 1
+            incrementBy: 1
+            cycle: false
+            cacheSize: 10  # Кэшировать 10 значений

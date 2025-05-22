@@ -1,0 +1,28 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0004-create-phone-data-table
+      author: javadev
+      schemaName: bank
+      changes:
+        - createTable:
+            tableName: phone_data
+            columns:
+              - column:
+                 name: id
+                 type: bigint
+                 constraints:
+                   primaryKey: true
+                 defaultValueSequenceNext: 'phone_seq'
+              - column:
+                 name: user_id
+                 type: bigint
+                 constraints:
+                   nullable: false
+                   foreignKeyName: fk_phone_user
+                   references: usr(id)
+              - column:
+                 name: phone
+                 type: varchar(11)
+                 constraints:
+                   nullable: false
+                   unique: true

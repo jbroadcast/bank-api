@@ -1,0 +1,6 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0001-create-bank-schema
+      author: javadev
+      changes:
+        - sql: CREATE SCHEMA IF NOT EXISTS bank;

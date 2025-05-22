@@ -1,0 +1,28 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0003-create-email-data-table
+      author: javadev
+      schemaName: bank
+      changes:
+        - createTable:
+            tableName: email_data
+            columns:
+              - column:
+                 name: id
+                 type: bigint
+                 constraints:
+                   primaryKey: true
+                 defaultValueSequenceNext: 'email_seq'
+              - column:
+                 name: user_id
+                 type: bigint
+                 constraints:
+                   nullable: false
+                   foreignKeyName: fk_email_user
+                   references: usr(id)
+              - column:
+                 name: email
+                 type: varchar(200)
+                 constraints:
+                   nullable: false
+                   unique: true

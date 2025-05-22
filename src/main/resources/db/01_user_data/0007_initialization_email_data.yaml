@@ -1,0 +1,47 @@
+databaseChangeLog:
+  - changeSet:
+      id: 0007-initialization-email-data
+      author: javadev
+      schemaName: bank
+      changes:
+
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 1 }
+              - column: { name: email, value: 'alexeev1@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 2 }
+              - column: { name: email, value: 'borisov1@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 2 }
+              - column: { name: email, value: 'borisov2@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 3 }
+              - column: { name: email, value: 'viktorov1@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 4 }
+              - column: { name: email, value: 'grigoriev1@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 4 }
+              - column: { name: email, value: 'grigoriev2@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 5 }
+              - column: { name: email, value: 'danylov1@example.com' }
+        - insert:
+            tableName: email_data
+            columns:
+              - column: { name: user_id, value: 5 }
+              - column: { name: email, value: 'danylov2@example.com' }

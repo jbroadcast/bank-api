@@ -1,0 +1,27 @@
+databaseChangeLog:
+  - include:
+      file: db/00_common/0001_create_schema.yaml
+  - include:
+      file: db/00_common/0002_create_user_sequence.yaml
+  - include:
+      file: db/00_common/0003_create_account_sequence.yaml
+  - include:
+      file: db/00_common/0004_create_email_data_sequence.yaml
+  - include:
+      file: db/00_common/0005_create_phone_data_sequence.yaml
+  - include:
+      file: db/01_user_data/0001_create_user.yaml
+  - include:
+      file: db/01_user_data/0002_create_account.yaml
+  - include:
+      file: db/01_user_data/0003_create_email_data.yaml
+  - include:
+      file: db/01_user_data/0004_create_phone_data.yaml
+  - include:
+      file: db/01_user_data/0005_initialization_user.yaml
+  - include:
+      file: db/01_user_data/0006_initialization_account.yaml
+  - include:
+      file: db/01_user_data/0007_initialization_email_data.yaml
+  - include:
+      file: db/01_user_data/0008_initialization_phone_data.yaml
