@@ -7,7 +7,7 @@ databaseChangeLog:
         - createSequence:
             sequenceName: email_seq
             dataType: bigint
-            startValue: 1
+            startValue: 1 # Либо startValue: 50 \ 100 (учитывая количество миграционных записей) и cacheSize: 10 и больше
             incrementBy: 1
             cycle: false
-            cacheSize: 10  # Кэшировать 10 значений
+            cacheSize: 1  # Либо Кэшировать 1 значение и startValue: 1

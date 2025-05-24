@@ -10,4 +10,4 @@ databaseChangeLog:
             startValue: 1
             incrementBy: 1
             cycle: false
-            cacheSize: 10  # Кэшировать 10 значений
+            cacheSize: 1  # Кэшировать 1 значение
