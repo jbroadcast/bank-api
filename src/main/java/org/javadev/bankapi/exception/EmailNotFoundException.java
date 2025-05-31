@@ -1,6 +1,6 @@
 package org.javadev.bankapi.exception;
 
-public class EmailNotFoundException extends BaseNotFoundException {
+public class EmailNotFoundException extends ResourceNotFoundException {
 
     public EmailNotFoundException(String message) {
         super(message);

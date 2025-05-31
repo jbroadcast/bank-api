@@ -86,7 +86,7 @@ public class EmailDataService {
 
     private void validateEmailUniqueness(String newEmail) {
         if (emailDataRepository.existsByEmail(newEmail)) {
-            throw new EmailAlreadyExistsException(newEmail);
+            throw new ForbiddenAddDuplicateEmailException(newEmail);
         }
     }
 

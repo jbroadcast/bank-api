@@ -7,7 +7,9 @@ import java.util.Objects;
 
 @Getter
 @Setter
+@Builder
 @NoArgsConstructor
+@AllArgsConstructor
 @Table(name = "phone_data", schema = "bank")
 @Entity
 public class PhoneData {

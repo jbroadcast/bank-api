@@ -1,6 +1,6 @@
 package org.javadev.bankapi.exception;
 
-public class UserNotFoundException extends BaseNotFoundException {
+public class UserNotFoundException extends ResourceNotFoundException {
 
     public UserNotFoundException(String message) {
         super(message);

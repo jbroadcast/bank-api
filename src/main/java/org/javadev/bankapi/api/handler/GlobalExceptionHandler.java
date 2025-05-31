@@ -2,7 +2,9 @@ package org.javadev.bankapi.api.handler;
 
 import jakarta.validation.ConstraintViolationException;
 import lombok.extern.slf4j.Slf4j;
-import org.javadev.bankapi.exception.*;
+import org.javadev.bankapi.exception.ForbiddenOperationException;
+import org.javadev.bankapi.exception.ResourceNotFoundException;
+import org.javadev.bankapi.exception.ResourceOwnershipException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -48,27 +50,21 @@ public class GlobalExceptionHandler {
 
     // UserExceptions
 
-    @ExceptionHandler(BaseNotFoundException.class)
-    public ResponseEntity<String> handle(BaseNotFoundException ex) {
-        log.error("Not found : {}", ex.getMessage());
+    @ExceptionHandler(ResourceNotFoundException.class)
+    public ResponseEntity<String> handle(ResourceNotFoundException ex) {
+        log.error("Not found exception: {}", ex.getMessage());
         return new ResponseEntity<>(ex.getMessage(), HttpStatus.NOT_FOUND);
     }
 
-    @ExceptionHandler(EmailAlreadyExistsException.class)
-    public ResponseEntity<String> handle(EmailAlreadyExistsException ex) {
-        log.error("Email already exists : {}", ex.getMessage());
-        return new ResponseEntity<>(ex.getMessage(), HttpStatus.CONFLICT);
-    }
-
-    @ExceptionHandler(EmailOwnershipException.class)
-    public ResponseEntity<String> handle(EmailOwnershipException ex) {
-        log.error("Email does not belong : {}", ex.getMessage());
+    @ExceptionHandler(ResourceOwnershipException.class)
+    public ResponseEntity<String> handle(ResourceOwnershipException ex) {
+        log.error("Ownership exception: {}", ex.getMessage());
         return new ResponseEntity<>(ex.getMessage(), HttpStatus.CONFLICT);
     }
 
     @ExceptionHandler(ForbiddenOperationException.class)
     public ResponseEntity<String> handle(ForbiddenOperationException ex) {
-        log.warn("Forbidden operation: {}", ex.getMessage());
+        log.warn("Forbidden operation exception: {}", ex.getMessage());
         return ResponseEntity.status(HttpStatus.FORBIDDEN)
             .body(ex.getMessage());
     }
