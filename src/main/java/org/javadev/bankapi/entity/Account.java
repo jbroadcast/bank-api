@@ -8,7 +8,9 @@ import java.util.Objects;
 
 @Getter
 @Setter
+@Builder
 @NoArgsConstructor
+@AllArgsConstructor
 @Table(name = "account", schema = "bank")
 @Entity
 public class Account {
@@ -41,6 +43,10 @@ public class Account {
         return id != null ? id.hashCode() : 0;
     }
 
+    // Исправление бесконечной рекурсии в toString() приводящей к StackOverflowError, путем переопределение toString().
+    // Если имеются взаимные ссылки между объектами, например, User ссылается на Account, а Account ссылается на User,
+    // и оба класса имеют метод toString(), который пытается вывести информацию о другом объекте,
+    // это может привести к бесконечному циклу.
     @Override
     public String toString() {
         return "Account{" +
